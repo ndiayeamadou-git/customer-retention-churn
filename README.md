@@ -15,7 +15,7 @@ Projet réalisé en binôme dans le cadre du Master 2 MIASHS (Université Lumiè
 
 ## Données
 
-Fichier `Telco-Customer-Churn.csv` (IBM Telco Customer Churn, 7 043 clients, 21 colonnes). Il n'est pas versionné : voir [`data/README.md`](data/README.md).
+Fichier `Telco-Customer-Churn.csv` (IBM Telco Customer Churn, 7 043 clients, 21 colonnes). voir [`data/`](data/).
 
 ## Reproduire
 
